@@ -19,7 +19,7 @@ Prepara una tabla con **función, imagen inicial, una acción, voz o silencio, e
 
 ## Personajes y continuidad
 
-Escribe una ficha breve y estable por personaje: nombre, edad aparente, cara, pelo, piel, ropa, rasgo reconocible y, si habla, carácter de la voz. Crea una imagen maestra en el estilo elegido y úsala como referencia en las escenas correspondientes, siguiendo [02](02_PERSONAJES_Y_CONTINUIDAD.md). Repite los rasgos estables en el prompt de la escena. S8 usa **+ Consistent Character** para guardar la referencia y **Use Consistent Character / Use from Library** al preparar cada plano; comprueba cómo aparecen esos controles en tu cuenta y qué imagen queda seleccionada para animar.
+Escribe una ficha breve y estable por personaje: nombre, edad aparente, cara, pelo, piel, ropa, rasgo reconocible y, si habla, carácter de la voz. Crea una imagen maestra en el estilo elegido y úsala como referencia en las escenas correspondientes, siguiendo [02](02_PERSONAJES_Y_CONTINUIDAD.md). Repite los rasgos estables en el prompt de la escena. La versión S8 del 18 de diciembre recomienda elegir la imagen del carrusel, usar **Save Image** (icono de disquete al pasar el cursor), localizarla en **My AI Images** y seleccionar la referencia desde Reference Photo al preparar cada plano. **+ Consistent Character** queda como alternativa cuando Save Image no aparece. Verifica qué imagen queda seleccionada para animar. Para primeros planos usa la parte de la ficha del pecho hacia arriba, sin prendas inferiores; la descripción completa se reserva para planos medios o amplios.
 
 Los personajes pueden cambiar de pose y emoción. Lleva un registro aparte de quién tiene cada objeto, posición en pantalla, dirección de mirada, lado de cámara y estado al terminar. No confíes solo en repetir un retrato para mantener una secuencia de acciones.
 
@@ -39,7 +39,7 @@ La fuente limita sus frases a ocho palabras y pide que empiecen de inmediato. En
 
 ## Ajustes manuales de la receta S8
 
-S8 observó estos controles en VideoExpress el **23 de octubre de 2026**. Son una configuración concreta para probar, no una obligación ni una garantía de resultados:
+S8 actualizó sus instrucciones en la versión **1.2.0 del 18 de diciembre de 2026** tras una prueba real de dos planos 3D en 9:16 y 16:9. Conserva esta configuración contextual de estilos; el realismo y una historia completa siguen pendientes en esa prueba.
 
 | Campo | Realista | 3D | 2D |
 | --- | --- | --- | --- |
@@ -47,7 +47,7 @@ S8 observó estos controles en VideoExpress el **23 de octubre de 2026**. Son un
 | Use Creative mode | Apagado | Encendido | Encendido |
 | Formato de su receta | Vertical 9:16 | Vertical 9:16 | Vertical 9:16 |
 
-Para los tres estilos, S8 desactiva la mejora automática de imagen y vídeo, activa Advanced Mode y Manual Video Length, y deja Video Only apagado cuando el sonido nace en el clip. Solicita **4 segundos** para acción sin diálogo o **5 segundos** para diálogo y después recorta el resultado. Al activar Manual Video Length, la fuente observó que el deslizador volvía a 10: verifica el valor después de activarlo. También indica desmarcar **Share this in the public gallery** para cada plano si no quieres publicarlo allí. Comprueba el estado visible de cada control antes de generar.
+Para los tres estilos, S8 desactiva la mejora automática de imagen y vídeo, activa Advanced Mode y Manual Video Length, y deja Video Only apagado cuando el sonido nace en el clip. Solicita **4 segundos** para acción sin diálogo o **5 segundos** para diálogo y después recorta el resultado. El deslizador de Manual Video Length (3–10 s) apareció inicialmente en 5 s durante la prueba del 18 de diciembre y conservó el último ajuste entre planos. Relee el valor en cada Create Video; corrige con las flechas si es necesario. También indica desmarcar **Share this in the public gallery** para cada plano si no quieres publicarlo allí. Comprueba el estado visible de cada control antes de generar.
 
 El estilo y el formato se eligen para el proyecto concreto. Puedes usar esta estructura narrativa con otra relación de aspecto y otra ruta de voz; en ese caso estaremos **adaptando** S8 y conviene probar primero una escena.
 
@@ -69,6 +69,10 @@ The selected image begins moving immediately. [CAMERA BEHAVIOUR]. [CHARACTER] [O
 
 Si necesitas localizar muchos clips por nombre, S8 empieza el prompt de vídeo con `S01`, `S02`… porque el título en **My AI Videos** toma el inicio del texto. Úsalo solo si compruebas que te ayuda a identificar tus renders y que no interfiere en la generación; nuestra ficha habitual lleva el código fuera del prompt copiable. Para una escena sin voz, elimina toda la cláusula de diálogo. Revisa que el resultado no invente palabras.
 
+## Revisión de primer plano y diálogo
+
+La prueba del 18 de diciembre identificó dos problemas concretos: los retratos salían demasiado abiertos cuando la ficha incluía prendas inferiores y un clip de diálogo mostró letras deformadas sobre la imagen. Al preparar un primer plano, describe únicamente lo visible desde el pecho y añade explícitamente el encuadre. Antes de montar, reproduce los planos con voz; si la frase queda escrita dentro del vídeo, puede regenerarse con una indicación clara junto a la línea hablada de que las palabras solo se oyen, sin subtítulos ni letras en la imagen. Comprueba el resultado. Si quieres subtítulos, incorpóralos en una capa editable en montaje.
+
 ## Montaje de ritmo rápido
 
 1. Busca los renders en **Media Library → My Media → My AI Videos** e identifícalos por plano, no por orden de renderizado.
@@ -77,8 +81,8 @@ Si necesitas localizar muchos clips por nombre, S8 empieza el prompt de vídeo c
 4. Si el montaje es de clips consecutivos, usa **Auto Align Clips** para cerrar huecos tras los recortes y vuelve a comprobar el orden. Si hay una locución o música sincronizada en otra pista, ajusta los cortes según ese audio y no apliques la alineación de forma ciega.
 5. Reproduce la secuencia completa: continuidad de objetos, palabras terminadas, ausencia de fotogramas negros y duración final. Guarda el proyecto y verifica cualquier exportación terminada en **My Videos**.
 
-S8 detalla el corte con **Cut**, borrado por menú contextual y recorte arrastrando bordes. Su equivalencia de 40 píxeles por segundo corresponde a un zoom concreto de la interfaz que observó; mide la regla actual o trabaja escuchando y viendo el material. Sus recortes fijos de emergencia pueden cortar palabras o suprimir una pausa valiosa, así que no sustituyen la revisión manual. Consulta [08](08_MONTAJE_Y_EXPORTACION_MANUALES.md).
+S8 detalla el corte con **Cut**, borrado por menú contextual y recorte arrastrando bordes. La revisión de diciembre mide la escala por el ancho de un clip conocido dividido por su duración, puesto que cada zoom la modifica. Trabaja escuchando y viendo el material. Al usar New revisa la relación de aspecto del lienzo; el primer Save abre el diálogo de nombre. El diálogo Export Video termina en Create; si muestra el progreso de una exportación anterior, Close permite esperar sin cancelar el trabajo. Comprueba la exportación en My Videos. Sus recortes fijos de emergencia pueden cortar palabras o suprimir una pausa valiosa, así que no sustituyen la revisión manual. Consulta [08](08_MONTAJE_Y_EXPORTACION_MANUALES.md).
 
 ## Procedencia y límites
 
-Fuente: [S8, commit 51f18c8](https://github.com/ai-playbooks/realistic-mini-dramas/tree/51f18c8b96622da5c1eeb3882a24dade5d1e529c), principalmente PLAYBOOK.md, las referencias de ritmo e interfaz y los tres ejemplos del directorio `examples/`. Esta ficha resume recursos creativos y controles de su receta. No reproduce sus prompts completos ni afirma que hayamos probado esos ajustes en nuestra cuenta. Los límites de número de personajes, duración, ritmo, ausencia de música y estilo son decisiones de esa producción, no propiedades universales de VideoExpress.
+Fuente inicial: [S8, commit 51f18c8](https://github.com/ai-playbooks/realistic-mini-dramas/tree/51f18c8b96622da5c1eeb3882a24dade5d1e529c). Actualizada con [S8 v1.2.0, commit 4972109](https://github.com/ai-playbooks/realistic-mini-dramas/tree/4972109ade797a2be5e0f53aaa41578803e370cc), principalmente CHANGELOG, PLAYBOOK y referencias de ritmo e interfaz. Las recetas de [19](19_PERSONAJES_REALISTAS_Y_VOCES.md) y [20](20_FOTOS_HISTORIAS_TEMATICAS_Y_FORMATOS.md) activan Creative mode en fotorealismo para anclar una persona a partir de fotos; S8 lo mantiene apagado para su mini drama realista. Compara los resultados de la ruta elegida. Esta ficha resume recursos creativos y controles de su receta. No reproduce sus prompts completos ni afirma que hayamos probado esos ajustes en nuestra cuenta. Los límites de número de personajes, duración, ritmo, ausencia de música y estilo son decisiones de esa producción, no propiedades universales de VideoExpress.

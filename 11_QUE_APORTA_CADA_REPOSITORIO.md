@@ -1,6 +1,6 @@
 # 11 · Qué aporta cada repositorio
 
-Los identificadores S1–S9 enlazan con [12](12_FUENTES_Y_LIMITES.md) y FUENTES.json. Esta comparación convierte recetas concretas en recursos para dirigir escenas; no reproduce sus instrucciones de ejecución automática.
+Los identificadores S1–S15 enlazan con [12](12_FUENTES_Y_LIMITES.md) y FUENTES.json. Esta comparación convierte recetas concretas en recursos para dirigir escenas; no reproduce sus instrucciones de ejecución automática.
 
 ## S1 · Stickman story agent
 
@@ -64,7 +64,7 @@ Los identificadores S1–S9 enlazan con [12](12_FUENTES_Y_LIMITES.md) y FUENTES.
 
 **Para nuestro método:** preparar minidramas y escenas publicitarias con tensión narrativa. La ficha [16](16_MINI_DRAMAS.md) adapta su planificación y sus controles a una producción realizada manualmente por el usuario. El recorte se añade a [08](08_MONTAJE_Y_EXPORTACION_MANUALES.md).
 
-**Particular de la receta:** 9:16, unos tres segundos finales por plano, frases de hasta ocho palabras, 4/5 segundos de generación, un tercio de planos sin diálogo, máximo tres personajes, giro hacia el 70 %, ausencia de música durante la generación y una ruta de habla nativa son elecciones para ese formato. Sus instrucciones de operar el navegador, generar todos los medios y exportar sin detenerse no se trasladan a esta biblioteca. Los nombres de controles y límites reflejan la interfaz observada por la fuente el 23 de octubre de 2026, no una garantía para todas las cuentas.
+**Particular de la receta:** 9:16, unos tres segundos finales por plano, frases de hasta ocho palabras, 4/5 segundos de generación, un tercio de planos sin diálogo, máximo tres personajes, giro hacia el 70 %, ausencia de música durante la generación y una ruta de habla nativa son elecciones para ese formato. Sus instrucciones de operar el navegador, generar todos los medios y exportar sin detenerse no se trasladan a esta biblioteca. La versión 1.2.0 del 18 de diciembre documenta cambios de interfaz, retrato de torso superior, comprobación de texto generado accidentalmente, guardado y exportación. La prueba fue pequeña, de dos planos 3D en los dos formatos. [16](16_MINI_DRAMAS.md) incorpora las correcciones.
 
 ## S9 · VideoExpress scripting para Codex
 
@@ -72,15 +72,52 @@ Los identificadores S1–S9 enlazan con [12](12_FUENTES_Y_LIMITES.md) y FUENTES.
 
 **Particular de la receta:** sus plantillas, referencias y nombres de campos pertenecen a una skill y a versiones concretas. Sus instrucciones de automatización no se incorporan; las funciones mencionadas que no hemos probado en nuestra cuenta quedan como pendientes. Artistly y CloneVoice ya se tratan en S5 y en [07](07_MUSICA_Y_ESCENAS_SIN_DIALOGO.md).
 
+## S10 · Two-Character Video Agent
+
+**Aporta:** dos anclas, mismo eje y distribución de escenario, tabla de estados coincidentes, cuatro enlaces de montaje y prompts de acción continua de 10 s. [18](18_DOS_PERSONAJES_Y_TRANSICIONES.md) adapta estos recursos a guiones animados y otros estilos.
+
+**Particular de la receta:** una toma continua o tres de 10 s, Creative y Advanced Mode apagados, referencias de personajes ya diseñadas, habla nativa y una estética común; otras rutas se pueden elegir según la escena.
+
+## S11 · Realistic Consistent Character Videos
+
+**Aporta:** retratos fotográficos en vestuario de la historia, descripciones faciales pormenorizadas, etiquetas físicas breves, ancla de voz y acento, reacción muda del oyente, varios planos dentro de un clip. [19](19_PERSONAJES_REALISTAS_Y_VOCES.md) desarrolla su preparación.
+
+**Particular de la receta:** Creative mode encendido en sus pruebas de semejanza, un hablante por clip, 8 s multishot o 5 s plano continuo, realismo y estética natural. El texto vocal puede variar de timbre entre generaciones.
+
+## S12 · Your Voice, Your Video
+
+**Aporta:** estrategia de narración con voz autorizada, guion dividido por segmento, generación de clips visuales sin sonido, relación entre clips y narración, subtítulos posteriores y montaje editable. [21](21_CLONEVOICE_Y_VIDEOSLY.md) sintetiza las funciones de CloneVoice, VideoExpress y Videosly.
+
+**Particular de la receta:** usa integraciones y herramientas de Videosly. La prueba del 4 de diciembre partió de un clon existente y confirmó montaje horizontal y tiempos reales; ciertos pasos de conexión, 9:16 y edición no se habían probado.
+
+## S13 · Wikipedia Documentary Videos in a Cloned Voice
+
+**Aporta:** investigación contrastada, clasificación de visuales en archivo auténtico, tarjeta de texto exacto o ilustración, créditos y palabra de entrada sincronizada con la narración. [22](22_DOCUMENTALES_CON_EVIDENCIA.md) aplica este criterio a nuestros documentales.
+
+**Particular de la receta:** propone Videosly y CloneVoice con etapas de producción, automatización y recursos de Wikimedia Commons. A fecha del 11 de diciembre la receta completa seguía pendiente de prueba, aunque se comprobó la investigación y algunos servicios en pruebas relacionadas.
+
+## S14 · Christmas Mini Dramas
+
+**Aporta:** transformación de una foto autorizada a varios estilos, retrato inicial con ropa del proyecto, ficha de torso superior para primeros planos, guía de estética y voz, giro preparado por un indicio y reacción emotiva. [20](20_FOTOS_HISTORIAS_TEMATICAS_Y_FORMATOS.md) traslada el enfoque a historias temáticas.
+
+**Particular de la receta:** 3D cartoon navideño, 9:16, tempo rápido, duraciones 4/5 s y narración/voz nativa de actores. El tema, estilo y duración se pueden escoger; algunas rutas de transformación no se habían verificado manualmente.
+
+## S15 · Bonus Skill, varios formatos
+
+**Aporta:** un guion y storyboard común, una referencia distinta por estilo, y composiciones y clips adaptados a cada formato. Orienta cómo organizar versiones con 9:16 y 16:9, animadas y realistas. [20](20_FOTOS_HISTORIAS_TEMATICAS_Y_FORMATOS.md) contiene la tabla de versiones.
+
+**Particular de la receta:** hasta cuatro proyectos completos y regeneración por versión; supone más tiempo y generaciones. Se comprobó una producción pequeña 3D en ambas orientaciones; otras combinaciones siguen pendientes.
+
 ## Contradicciones que conviene resolver por contexto
 
 | Tema | Lo que difiere | Criterio de esta biblioteca |
 | --- | --- | --- |
 | Audio | Voz integrada, habla nativa o pista larga externa | Elegir por función y ruta; no activar todo a la vez |
 | Referencia 2 | Lugar vacío o segundo personaje | Priorizar la necesidad de ese plano y los huecos reales |
-| Cámara | Plano continuo en S1/S4/S6, varios planos en S2/S3 | Usar continuidad para interacción y varios ángulos para explicación si procede |
-| Expresión vocal | Neutral para estabilidad en S4, intensa en S7 | Probar equilibrio entre continuidad de voz e interpretación |
-| Texto | Generado en collage o superpuesto en edición | Para texto exacto, recomendar una capa editable |
+| Cámara | Plano continuo en S1/S4/S6/S10, varios planos en S2/S3/S11 | Usar continuidad para interacción y varios ángulos para explicación si procede |
+| Creative mode | S10 apagado, S8 realista apagado, S11/S14/S15 encendido en sus rutas | Elegir por fin de la referencia y estética; probar semejanza y continuidad |
+| Expresión vocal | Neutral para estabilidad en S4, intensa en S7 o dirigida por acento en S11 | Probar equilibrio entre continuidad de voz e interpretación |
+| Texto | Generado en collage o superpuesto en edición; tarjetas verificadas en S13 | Para texto exacto, recomendar una capa editable |
 | Revisión | Algunas recetas omiten escuchar o ver medios | El usuario revisa imágenes y clips manualmente; la IA no inventa comprobaciones |
 | Final | Algunas paran al entrar en cola; otras revisan exportado | Distinguir siempre «solicitado», «terminado» y «abierto/revisado» |
 

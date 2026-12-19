@@ -17,9 +17,11 @@ Prepara una ficha por personaje: nombre, edad aparente, proporciones, rasgos de 
 
 **Referencia de identidad ≠ imagen inicial del clip.** Use from Library puede seleccionar la imagen que se animará; Reference Photo sirve para condicionar identidad al crear la escena. Confundirlos puede producir un retrato animado cuando querías una acción.
 
+Las fichas [19](19_PERSONAJES_REALISTAS_Y_VOCES.md) y [20](20_FOTOS_HISTORIAS_TEMATICAS_Y_FORMATOS.md) detallan cómo transformar una foto en un ancla con el vestuario y acabado finales. Para un retrato del pecho hacia arriba o un primer plano, redacta una versión de la descripción con solo los rasgos y prendas visibles. Las pruebas de S8 del 18 de diciembre observaron que citar pantalones y botas podía inducir encuadres de cuerpo completo.
+
 ## Elegir qué ocupa la segunda referencia
 
-Reference Photo 2 tiene usos distintos según la fuente: S1 propone un escenario vacío fijo; S4 y S6 lo usan para un segundo personaje recurrente. Decide cuál necesita más apoyo visual. No prometas que dos huecos bastan para dos personajes y un escenario simultáneamente. Si falta una referencia, simplifica el plano y describe el escenario con precisión; una capacidad adicional debe comprobarse en la interfaz actual.
+Reference Photo 2 tiene usos distintos según la fuente: S1 propone un escenario vacío fijo; S4, S6, S10 y S11 lo usan para un segundo personaje recurrente. Para un plano individual, selecciona solo la referencia correspondiente y restáurala en las tomas conjuntas según [18](18_DOS_PERSONAJES_Y_TRANSICIONES.md). Decide cuál necesita más apoyo visual. No prometas que dos huecos bastan para dos personajes y un escenario simultáneamente. Si falta una referencia, simplifica el plano y describe el escenario con precisión; una capacidad adicional debe comprobarse en la interfaz actual.
 
 S2 usa una hoja de personaje con varias vistas para el presentador. S4 prefiere una sola figura para evitar que el modelo copie varias. Son alternativas contextuales: empezaremos con una sola figura limpia y usaremos una hoja multivista cuando una prueba la justifique.
 

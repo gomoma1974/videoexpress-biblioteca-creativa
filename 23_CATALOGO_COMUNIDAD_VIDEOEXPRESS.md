@@ -1,0 +1,46 @@
+# 23 · Catálogo de la comunidad VideoExpress
+
+Consulta de [VideoExpress.AI Workflows / DualUp](https://community.dualup.com/) el **19 de diciembre de 2026**. Se abrieron las 23 fichas de recursos que mostraba el catálogo de VideoExpress: 14 Agent Workflows, 7 Custom GPT y 3 Gemini Gems (First Frame / Last Frame figura en ambas categorías). Todas las fichas llevan VideoExpress como creador verificado en la comunidad.
+
+## Agentes con fuentes técnicas
+
+Los 14 agentes enlazan repositorios de ai-playbooks y ofrecen sus instrucciones de origen. Las fichas de esta biblioteca transforman sus técnicas en preparación para producción manual.
+
+| Recurso de la comunidad | Fuente | Consulta de técnicas |
+| --- | --- | --- |
+| [BONUS Christmas Video Skill (Different Aspect Ratios)](https://community.dualup.com/@videoexpress/workflows/bonus-christmas-video-skill-different-aspect-ratios) | S15 · [GitHub](https://github.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios) | [20](20_FOTOS_HISTORIAS_TEMATICAS_Y_FORMATOS.md) |
+| [Christmas Theme Viral Video Creation Workflow](https://community.dualup.com/@videoexpress/workflows/christmas-theme-viral-video-creation-workflow) | S14 · [GitHub](https://github.com/ai-playbooks/christmas-mini-dramas) | [20](20_FOTOS_HISTORIAS_TEMATICAS_Y_FORMATOS.md) |
+| [Netflix Style Documentaries With YOUR Voice](https://community.dualup.com/@videoexpress/workflows/netflix-style-documentaries-with-your-voice-free-workflow) | S13 · [GitHub](https://github.com/ai-playbooks/clonevoice-videosly-wikipedia-documentary-videos) | [22](22_DOCUMENTALES_CON_EVIDENCIA.md) |
+| [Viral Faceless YouTube Videos With Your Real Voice](https://community.dualup.com/@videoexpress/workflows/viral-faceless-youtube-videos-with-your-real-voice) | S12 · [GitHub](https://github.com/ai-playbooks/clonevoice-videosly-videoexpress-your-voice-videos) | [21](21_CLONEVOICE_Y_VIDEOSLY.md) |
+| [Realistic Consistent Character AI Videos Workflow](https://community.dualup.com/@videoexpress/workflows/realistic-consistent-character-ai-videos-workflow) | S11 · [GitHub](https://github.com/ai-playbooks/realistic-consistent-character-videos) | [19](19_PERSONAJES_REALISTAS_Y_VOCES.md) |
+| [AI Cartoon Movies with Agent](https://community.dualup.com/@videoexpress/workflows/videoexpress-two-character-video-agent) | S10 · [GitHub](https://github.com/ai-playbooks/videoexpress-two-character-agent) | [18](18_DOS_PERSONAJES_Y_TRANSICIONES.md) |
+| [Realistic Mini Dramas Workflow](https://community.dualup.com/@videoexpress/workflows/realistic-mini-dramas-workflow) | S8 · [GitHub](https://github.com/ai-playbooks/realistic-mini-dramas) | [16](16_MINI_DRAMAS.md), actualizado a v1.2.0 |
+| [VideoExpress + CloneVoice Stickman Story Workflow](https://community.dualup.com/@videoexpress/workflows/videoexpress-clonevoice-stickman-story-workflow) | S1 · [GitHub](https://github.com/ai-playbooks/videoexpress-stickman-story-agent) | [02](02_PERSONAJES_Y_CONTINUIDAD.md), [03](03_NARRACION_INTEGRADA.md) |
+| [Historical Documentary Video Workflow](https://community.dualup.com/@videoexpress/workflows/historical-documentary-video-workflow) | S2 · [GitHub](https://github.com/ai-playbooks/historical-documentary-video-workflow) | [06](06_DOCUMENTAL_E_HISTORIA.md) |
+| [Vox Style Video Workflow](https://community.dualup.com/@videoexpress/workflows/vox-style-video-workflow) | S3 · [GitHub](https://github.com/ai-playbooks/vox-style-documentary) | [06](06_DOCUMENTAL_E_HISTORIA.md) |
+| [English Learning Videos Workflow](https://community.dualup.com/@videoexpress/workflows/english-learning-videos-workflow) | S4 · [GitHub](https://github.com/ai-playbooks/slow_english_learning_videos) | [04](04_DIALOGO_Y_SINCRONIZACION_LABIAL.md) |
+| [AI Kids Music Videos Workflow](https://community.dualup.com/@videoexpress/workflows/ai-kids-music-videos-workflow) | S5 · [GitHub](https://github.com/ai-playbooks/nursery_rhyme_music_video) | [07](07_MUSICA_Y_ESCENAS_SIN_DIALOGO.md) |
+| [CloneVoice + VideoExpress Narrative Video Workflow](https://community.dualup.com/@videoexpress/workflows/clonevoice-videoexpress-narrative-video-workflow) | S6 · [GitHub](https://github.com/ai-playbooks/clonevoice-videoexpress-2d-narrative-workflow) | [03](03_NARRACION_INTEGRADA.md) |
+| [Full-Length Consistent Character Video With One Prompt](https://community.dualup.com/@videoexpress/workflows/full-length-consistent-character-video-with-one-prompt) | S7 · [GitHub](https://github.com/ai-playbooks/videoexpress-consistent-character-talking-video) | [04](04_DIALOGO_Y_SINCRONIZACION_LABIAL.md) |
+
+El inventario de versiones y documentos consultados está en [FUENTES.json](FUENTES.json) y [12](12_FUENTES_Y_LIMITES.md). S9, la skill independiente de VideoExpress, permanece en la biblioteca y no forma parte de este catálogo de DualUp.
+
+## GPT personalizados y Gemini Gems
+
+Estas nueve fichas se consultaron en la misma sesión. En todas la sección System prompt indicaba que no había instrucciones disponibles. Se conserva el acceso publicado, la síntesis de su descripción y una aplicación posible para nuestra forma de trabajo. No se han extraído instrucciones internas ni ejecutado los asistentes.
+
+| Recurso | Qué anuncia la ficha | Aplicación en nuestra biblioteca |
+| --- | --- | --- |
+| [Motion Graphics Animation](https://community.dualup.com/@videoexpress/workflows/motion-graphics-animation-workflow) · [GPT](https://chatgpt.com/g/g-6a5a5c070fe0819194212e85e99261be-motion-graphics-explainer-workflow-videoexpress-ai) | Secuencia gráfica, dirección tipográfica, transiciones y prompts de animación | Planificar gráficos con una idea por plano, texto legible en una capa y transiciones motivadas |
+| [Unlimited Viral Shorts](https://community.dualup.com/@videoexpress/workflows/unlimited-viral-shorts-workflow) · [GPT](https://chatgpt.com/g/g-6a63899d2e588191ad0c658729c1da02-viral-shorts-video-workflow-videoexpress-ai) | Estilo, creadores IA consistentes y cortos seriados | Preparar una identidad y formato repetibles para una serie, con ganchos variados |
+| [Idea To 3D Documentary](https://community.dualup.com/@videoexpress/workflows/idea-to-3d-documentary-workflow) · [GPT](https://chatgpt.com/g/g-6a2c2d229f3c819196ff757c65cc54af-idea-to-3d-documentary-workflow-videoexpress-ai) | Arco documental narrado, reconstrucciones 3D y prompts de imagen, vídeo y voz | Combinar [06](06_DOCUMENTAL_E_HISTORIA.md) y [22](22_DOCUMENTALES_CON_EVIDENCIA.md) con una estética 3D |
+| [10,000 Hours Into AI Video Automation](https://community.dualup.com/@videoexpress/workflows/10-000-hours-into-ai-video-automation) · [GPT](https://chatgpt.com/g/g-6a3566fa808c819191ddbc4d16707d9a-10000-hours-into-ai-video-automation) | Consejos de planificación, diseño y mejora de automatizaciones | Mantener un proceso de trabajo reproducible y un registro de pruebas |
+| [First Frame / Last Frame](https://community.dualup.com/@videoexpress/workflows/first-frame-last-frame-workflow) · [GPT](https://chatgpt.com/g/g-6a1089f728b88191919cc6597f70d1ce-first-frame-last-frame-video-generation-workflow) · [Gem](https://gemini.google.com/gem/1zPyh1S4GuKNhxQaPkbd3Lqd5q_cPZemp?usp=sharing) | Inicio, final y lógica de transición para transformaciones o antes/después | Planificar estados inicial y final coincidentes, y usar el control correspondiente si está disponible y se comprueba |
+| [3D Animated Short Film](https://community.dualup.com/@videoexpress/workflows/3d-animated-short-film-workflow) · [GPT](https://chatgpt.com/g/g-6a07478dd27c8191b61ab3bacf115481-idea-to-3d-short-film-workflow-videoexpress-ai) | Deseo del personaje, momentos emocionales, tiempos, prompts y lip sync | Desarrollar un cortometraje con objetivo, obstáculos, emoción y puesta en escena |
+| [Gemini 3D Animation](https://community.dualup.com/@videoexpress/workflows/gemini-3d-animation-gem) · [Gem](https://gemini.google.com/gem/13dFDKABeTucRMrgArEu2I2TwBm0-oOzz?usp=sharing) | Concepto, personajes 3D consistentes, escenas y prompts | Trabajar anclas, continuidad y arcos de emoción en una misma película |
+| [Realistic Talking Video](https://community.dualup.com/@videoexpress/workflows/realistic-talking-video-workflow) · [GPT](https://chatgpt.com/g/g-6a074c3dce048191806fc1b9cea73213-idea-to-realistic-short-film-videoexpress-ai) | Puesta en escena realista, diálogo y dirección a cámara | Elegir habla nativa o Lipsync HD y especificar la interpretación |
+| [Gemini Realistic Video](https://community.dualup.com/@videoexpress/workflows/gemini-realistic-video-gem) · [Gem](https://gemini.google.com/gem/1NX75ZNpJX6mFivtSIiDaiuBNytuGAd21?usp=sharing) | Escena ejecutable con tensión visual, acción plausible y dirección labial | Delimitar acción, arco de escena y encuadre realista |
+
+## Utilizar este catálogo
+
+Para una idea nueva, consulta primero el mapa de [01](01_ELEGIR_LA_TECNICA.md). Las aplicaciones creativas de la última columna son propuestas nuestras a partir de las descripciones públicas, no reglas verificadas que esos asistentes usen. Si consultamos un GPT o Gem en una sesión futura, solo se podrá incorporar como evidencia un ejemplo observado de su salida o documentación publicada. El catálogo no contiene una ficha específica de TalkingPhotos en esta consulta. Registra futuras novedades con fecha, enlace y lo que se haya comprobado.

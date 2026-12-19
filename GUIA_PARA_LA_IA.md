@@ -8,7 +8,7 @@ Las fuentes originales están escritas para agentes automáticos. Aquí se usan 
 
 ## Cómo empezar una historia
 
-Lee README y 01. Consulta las fichas técnicas que realmente necesites y 12 para su procedencia. Usa el contexto ya proporcionado; pregunta solo por una decisión que cambie materialmente el resultado. Propón valores razonables cuando aún no se hayan elegido y márcalos como propuestas.
+Lee README y 01. Consulta las fichas técnicas que realmente necesites y 12 para su procedencia. La ficha [23](23_CATALOGO_COMUNIDAD_VIDEOEXPRESS.md) identifica todos los recursos de la comunidad consultados en diciembre de 2026 y enlaza las nuevas fichas 18–22. Utiliza los recursos de GPT y Gemini como referencias públicas de propósito hasta disponer de documentación técnica o resultados observados. Usa el contexto ya proporcionado; pregunta solo por una decisión que cambie materialmente el resultado. Propón valores razonables cuando aún no se hayan elegido y márcalos como propuestas.
 
 Antes de los prompts, define: qué quiere alguien, qué lo dificulta, qué cambia y qué debe sentir o entender el espectador. Selecciona el formato y el lenguaje visual del proyecto. Mezclar narrador y diálogo no exige cambiar de estética. Un salto entre fotografía y dibujo debe tener una razón comprensible.
 

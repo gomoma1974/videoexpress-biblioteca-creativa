@@ -1,5 +1,5 @@
 {
-  "version_biblioteca": "0.3",
+  "version_biblioteca": "0.4",
   "idioma": "es",
   "modo": "asesoramiento_y_produccion_manual_por_el_usuario",
   "fuentes": [
@@ -110,10 +110,23 @@
     {
       "id": "S8",
       "repositorio": "https://github.com/ai-playbooks/realistic-mini-dramas",
-      "commit": "51f18c8b96622da5c1eeb3882a24dade5d1e529c",
-      "consulta": "2026-10-25",
+      "commit": "4972109ade797a2be5e0f53aaa41578803e370cc",
+      "consulta": "2026-12-19",
       "licencia_declarada_en_metadatos": null,
       "documentos_obtenidos_para_consulta": [
+        "README.md",
+        "SYSTEM_PROMPT.md",
+        "CHANGELOG.md",
+        "PLAYBOOK.md",
+        "skills/realistic-mini-dramas/references/videoexpress-ui-map.md",
+        "skills/realistic-mini-dramas/references/fast-pacing-and-trim.md",
+        "docs/troubleshooting.md"
+      ],
+      "documentos_originales_incluidos_en_esta_biblioteca": false,
+      "tipo_de_uso": "Síntesis propia de dramaturgia, configuración y montaje para producción manual; atribución mediante enlaces.",
+      "consulta_inicial": "2026-10-25",
+      "commit_inicial": "51f18c8b96622da5c1eeb3882a24dade5d1e529c",
+      "documentos_consulta_inicial": [
         "README.md",
         "PLAYBOOK.md",
         "skills/realistic-mini-dramas/references/fast-pacing-and-trim.md",
@@ -124,8 +137,8 @@
         "examples/3d-hold-the-line.md",
         "examples/2d-office-heist.md"
       ],
-      "documentos_originales_incluidos_en_esta_biblioteca": false,
-      "tipo_de_uso": "Síntesis propia de dramaturgia, configuración y montaje para producción manual; atribución mediante enlaces."
+      "version": "1.2.0",
+      "evidencia": "Prueba de origen del 18 de diciembre en 3D de dos planos en 9:16 y 16:9; pendiente realismo y drama completo."
     },
     {
       "id": "S9",
@@ -147,6 +160,157 @@
       ],
       "documentos_originales_incluidos_en_esta_biblioteca": false,
       "tipo_de_uso": "Síntesis original en español de flujo creativo, continuidad, prompting y revisión para producción manual; atribución mediante enlace. Sin redistribuir la skill ni sus archivos de automatización."
+    },
+    {
+      "id": "S10",
+      "repositorio": "https://github.com/ai-playbooks/videoexpress-two-character-agent",
+      "commit": "1585ce019349840eb75c8d940eb53c33456860e7",
+      "consulta": "2026-12-19",
+      "licencia_declarada_en_metadatos": null,
+      "documentos_obtenidos_para_consulta": [
+        "README.md",
+        "SYSTEM_PROMPT.md"
+      ],
+      "documentos_originales_incluidos_en_esta_biblioteca": false,
+      "tipo_de_uso": "Síntesis original en español de técnicas creativas, preparación y producción manual; atribución mediante enlaces.",
+      "evidencia": "Documentación de dos personajes, planos continuos y transiciones; sin prueba propia."
+    },
+    {
+      "id": "S11",
+      "repositorio": "https://github.com/ai-playbooks/realistic-consistent-character-videos",
+      "commit": "e8a47b8269d1fb6d8e5be6a27bec7d2cf9714d90",
+      "consulta": "2026-12-19",
+      "licencia_declarada_en_metadatos": null,
+      "documentos_obtenidos_para_consulta": [
+        "README.md",
+        "SYSTEM_PROMPT.md",
+        "PLAYBOOK.md",
+        "docs/troubleshooting.md",
+        "docs/video-prompting.md",
+        "skills/realistic-consistent-character-videos/references/videoexpress-ui-map.md",
+        "examples/realistic-rooftop-tickets.md"
+      ],
+      "documentos_originales_incluidos_en_esta_biblioteca": false,
+      "tipo_de_uso": "Síntesis original en español de técnicas creativas, preparación y producción manual; atribución mediante enlaces.",
+      "evidencia": "Mapa de interfaz con observaciones 6 nov. y receta de semejanza y habla nativa; sin prueba propia.",
+      "version": "1.0.0"
+    },
+    {
+      "id": "S12",
+      "repositorio": "https://github.com/ai-playbooks/clonevoice-videosly-videoexpress-your-voice-videos",
+      "commit": "4170dd6d46c6440f45a9465d4fdaa2d8c3e39121",
+      "consulta": "2026-12-19",
+      "licencia_declarada_en_metadatos": null,
+      "documentos_obtenidos_para_consulta": [
+        "README.md",
+        "SYSTEM_PROMPT.md",
+        "PLAYBOOK.md",
+        "docs/troubleshooting.md",
+        "docs/video-prompting.md",
+        "docs/tested-run.md",
+        "examples/cold-glass.md",
+        "skills/clonevoice-videosly-videoexpress-your-voice-videos/references/videoexpress-browser-flow.md",
+        "skills/clonevoice-videosly-videoexpress-your-voice-videos/references/clonevoice-browser-flow.md",
+        "skills/clonevoice-videosly-videoexpress-your-voice-videos/references/videosly-browser-fallback.md"
+      ],
+      "documentos_originales_incluidos_en_esta_biblioteca": false,
+      "tipo_de_uso": "Síntesis original en español de técnicas creativas, preparación y producción manual; atribución mediante enlaces.",
+      "evidencia": "Prueba 4 dic. en 16:9 con clon existente, clips silenciosos y Videosly; otros pasos pendientes."
+    },
+    {
+      "id": "S13",
+      "repositorio": "https://github.com/ai-playbooks/clonevoice-videosly-wikipedia-documentary-videos",
+      "commit": "75ed9b7de2b1166b3492b4131902a96205ee8eb8",
+      "consulta": "2026-12-19",
+      "licencia_declarada_en_metadatos": null,
+      "documentos_obtenidos_para_consulta": [
+        "README.md",
+        "SYSTEM_PROMPT.md",
+        "PLAYBOOK.md",
+        "docs/troubleshooting.md",
+        "docs/picture-routing.md",
+        "docs/tested-run.md",
+        "skills/clonevoice-videosly-wikipedia-documentary-videos/references/research-and-script.md",
+        "skills/clonevoice-videosly-wikipedia-documentary-videos/references/picture-plan.md",
+        "skills/clonevoice-videosly-wikipedia-documentary-videos/references/voice-choice.md",
+        "skills/clonevoice-videosly-wikipedia-documentary-videos/references/wikipedia-images.md",
+        "skills/clonevoice-videosly-wikipedia-documentary-videos/references/text-cards.md",
+        "examples/the-great-stink-1858.md"
+      ],
+      "documentos_originales_incluidos_en_esta_biblioteca": false,
+      "tipo_de_uso": "Síntesis original en español de técnicas creativas, preparación y producción manual; atribución mediante enlaces.",
+      "evidencia": "Investigación y consultas de Commons comprobadas; flujo documental completo pendiente.",
+      "version": "0.1.0"
+    },
+    {
+      "id": "S14",
+      "repositorio": "https://github.com/ai-playbooks/christmas-mini-dramas",
+      "commit": "247cafeb03370be725eef41eef2c0c8d3177fc9b",
+      "consulta": "2026-12-19",
+      "licencia_declarada_en_metadatos": null,
+      "documentos_obtenidos_para_consulta": [
+        "README.md",
+        "SYSTEM_PROMPT.md",
+        "PLAYBOOK.md",
+        "docs/troubleshooting.md",
+        "skills/christmas-mini-dramas/references/cartoon-look-and-voice.md",
+        "skills/christmas-mini-dramas/references/fast-pacing-and-trim.md",
+        "skills/christmas-mini-dramas/references/videoexpress-ui-map.md",
+        "examples/christmas-snowed-in.md"
+      ],
+      "documentos_originales_incluidos_en_esta_biblioteca": false,
+      "tipo_de_uso": "Síntesis original en español de técnicas creativas, preparación y producción manual; atribución mediante enlaces.",
+      "evidencia": "Guía de estilo y ruta de fotos; interfaz de diciembre, Smart Edit y carga de fotos pendientes de verificación directa en su mapa.",
+      "version": "2.1.0"
+    },
+    {
+      "id": "S15",
+      "repositorio": "https://github.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios",
+      "commit": "6a5d7c9375b236c7126dfa9d1a6635362776295a",
+      "consulta": "2026-12-19",
+      "licencia_declarada_en_metadatos": null,
+      "documentos_obtenidos_para_consulta": [
+        "README.md",
+        "SYSTEM_PROMPT.md",
+        "PLAYBOOK.md",
+        "docs/troubleshooting.md",
+        "skills/christmas-mini-dramas-multiple-aspect-ratios/references/cartoon-look-and-voice.md",
+        "skills/christmas-mini-dramas-multiple-aspect-ratios/references/fast-pacing-and-trim.md",
+        "skills/christmas-mini-dramas-multiple-aspect-ratios/references/videoexpress-ui-map.md",
+        "examples/variations-the-wrong-gift.md"
+      ],
+      "documentos_originales_incluidos_en_esta_biblioteca": false,
+      "tipo_de_uso": "Síntesis original en español de técnicas creativas, preparación y producción manual; atribución mediante enlaces.",
+      "evidencia": "Variantes de formato y estilo; prueba de interfaz referenciada del 18 de diciembre; cuatro variantes completas pendientes.",
+      "version": "1.1.0"
     }
-  ]
+  ],
+  "revision_fuentes_anteriores": {
+    "fecha": "2026-12-19",
+    "sin_cambios": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7"
+    ],
+    "actualizadas": [
+      "S8"
+    ],
+    "alcance": "S9 independiente, no forma parte del catálogo de DualUp."
+  },
+  "catalogo_comunidad": {
+    "url": "https://community.dualup.com/",
+    "consulta": "2026-12-19",
+    "fichas_revisadas": 23,
+    "agentes_github": 14,
+    "recursos_gpt_gem": 9,
+    "gpt": 7,
+    "gem": 3,
+    "solapamiento": 1,
+    "detalle": "23_CATALOGO_COMUNIDAD_VIDEOEXPRESS.md",
+    "alcance": "Revisión de fichas de los 23 recursos; documentación de origen disponible para agentes, descripciones y enlaces de GPT/Gems sin system prompt público. No se ejecutaron esos asistentes."
+  }
 }

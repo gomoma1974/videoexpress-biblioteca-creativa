@@ -53,8 +53,10 @@ No fuerces una cámara móvil en todas las escenas. El movimiento de cámara tam
 
 ## Enlaces y fotogramas inicial/final
 
-Esta edición documenta principalmente generación desde una imagen seleccionada. Los siete repositorios no constituyen una guía completa y validada de todos los controles de First Frame / Last Frame. Si queremos esa función específica, consultaremos su documentación y la interfaz antes de dar pasos concretos.
+Esta edición documenta principalmente generación desde una imagen seleccionada. La comunidad incluye un [GPT y un Gem sobre First Frame / Last Frame](23_CATALOGO_COMUNIDAD_VIDEOEXPRESS.md); sus instrucciones internas no estaban publicadas en las fichas y aún no hemos comprobado ese control específicamente. Si queremos esa función específica, consultaremos su documentación y la interfaz antes de dar pasos concretos.
 
 Para continuidad ordinaria, conserva referencias originales y el estado de salida. Inspecciona tú el final del clip cuando un contacto o un enlace sea importante. Recrear la siguiente imagen a partir del plan puede dar libertad; usar un fotograma real puede mejorar un enlace concreto, pero también arrastrar defectos de identidad.
+
+Consulta [18](18_DOS_PERSONAJES_Y_TRANSICIONES.md) para corte sobre acción, puente de cámara, salida y entrada y saltos de lugar; [19](19_PERSONAJES_REALISTAS_Y_VOCES.md) para varios planos con diálogo en una sola generación. En S10 y S11 el prompt de movimiento se escribe en prosa cronológica con los cortes explícitos cuando corresponda. Es otra forma documentada de plantear los cortes, junto a los tiempos de S2/S3.
 
 Procedencia: S1 §§2–6, S2 planificación y multi-shot, S3 §§4–6, S4 §§3–4 y S6 §11. Ejemplos y tabla de dirección: síntesis propia.

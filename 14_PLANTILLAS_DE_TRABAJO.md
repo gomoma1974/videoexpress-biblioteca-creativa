@@ -121,3 +121,11 @@ Conclusión limitada a:
 ```
 
 Estas plantillas son propias y trasladan al trabajo manual la planificación por escenas, continuidad y control de hechos que aportan S1–S7.
+
+## Complementos según el proyecto
+
+Para una historia con varios personajes, añade a cada fila las referencias en orden, lados de pantalla, manos y objetos, dirección de mirada y tipo de enlace ([18](18_DOS_PERSONAJES_Y_TRANSICIONES.md)). Si tienen diálogo, guarda por actor una descripción vocal fija y una etiqueta física breve ([19](19_PERSONAJES_REALISTAS_Y_VOCES.md)).
+
+Cuando haya varias orientaciones o estilos, lleva una matriz de versión, anclas, imagen inicial, toma elegida, estado de clips, proyecto y exportación ([20](20_FOTOS_HISTORIAS_TEMATICAS_Y_FORMATOS.md)). Reutiliza el guion común y distingue cada archivo por versión.
+
+Para voz externa, asigna a cada segmento las palabras aprobadas, nombre de voz, tiempo real y clip disponible ([21](21_CLONEVOICE_Y_VIDEOSLY.md)). Para documental, añade recurso (archivo, tarjeta o ilustración), palabra de entrada en la narración, fuente de hechos, crédito y estado de comprobación de cada imagen ([22](22_DOCUMENTALES_CON_EVIDENCIA.md)).

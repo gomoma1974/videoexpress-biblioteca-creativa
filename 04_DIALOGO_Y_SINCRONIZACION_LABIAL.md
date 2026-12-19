@@ -49,8 +49,12 @@ Un ancla de voz repite edad vocal, tono, timbre, acento y ritmo. Ayuda a orienta
 
 S4 evita gritos, susurros y cambios extremos para reducir variaciones de timbre. S7 sí dirige emociones vocales intensas. Decide qué priorizar: continuidad sonora estable o interpretación expresiva. No combines «susurra», «grita» y «mantén exactamente el mismo volumen» en la misma dirección.
 
+Las técnicas S11 y S14 precisan cómo identificar al hablante mediante rasgos visibles, repetir una descripción vocal de lenguaje, acento, textura y ritmo, y dirigir al oyente con una acción silenciosa. Consulta [19](19_PERSONAJES_REALISTAS_Y_VOCES.md) para planos múltiples con habla nativa y [20](20_FOTOS_HISTORIAS_TEMATICAS_Y_FORMATOS.md) para voces en estilos animados. La [ficha 21](21_CLONEVOICE_Y_VIDEOSLY.md) documenta voz clonada sobre clips visuales.
+
 ## Conversación de dos personajes
 
 Planifica quién habla en cada plano, dónde mira y de qué lado del eje está la cámara. Mantén al oyente en silencio cuando aparece. Alterna plano medio del hablante, contraplano y reacción si la historia lo requiere. No afirmamos que se haya validado Lipsync HD con dos actores simultáneos: la fuente S7 no usa Add Actor 2 en su producción de un actor.
+
+Si la imagen del clip muestra letras o subtítulos generados como parte del diálogo, revisa [16](16_MINI_DRAMAS.md), que recoge la corrección documentada en diciembre.
 
 Procedencia: S7 pasos 1–6; S4 §§2–4; S2 introducción y ancla de presentador. Consulta las plantillas propias de 10.

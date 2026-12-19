@@ -26,7 +26,7 @@ La carpeta Voiceover vacía no significa que un MP4 carezca de audio. Reproduce 
 
 Comprueba palabras completas, pausas naturales, cambios de voz, continuidad de objetos y duración real. Si separas Audio and Video para recortar un diálogo, aplica el mismo inicio y final a ambas partes. No alinees por separado trozos alternos de dos actores: podrías romper el tiempo de la conversación.
 
-Para un [mini drama de ritmo rápido](16_MINI_DRAMAS.md), localiza en cada clip el primer fotograma con acción útil o el inicio de la primera palabra. Recorta el arranque inmóvil y el tiempo sobrante después de la última acción o palabra. Conserva una pequeña entrada y salida para que no se corten sílabas ni reacciones. Puedes dividir con Cut en el cabezal y borrar cada fragmento sobrante con el menú contextual, o arrastrar los bordes del clip. Según S8, borrar deja un hueco: revisa el resultado y usa Auto Align Clips si ese montaje es de clips consecutivos. La escala de píxeles que cita S8 solo vale para el zoom con que la observó; guíate por la regla visible y por la reproducción. Una pausa intencionada de tensión no es material sobrante.
+Para un [mini drama de ritmo rápido](16_MINI_DRAMAS.md), localiza en cada clip el primer fotograma con acción útil o el inicio de la primera palabra. Recorta el arranque inmóvil y el tiempo sobrante después de la última acción o palabra. Conserva una pequeña entrada y salida para que no se corten sílabas ni reacciones. Puedes dividir con Cut en el cabezal y borrar cada fragmento sobrante con el menú contextual, o arrastrar los bordes del clip. Según S8, borrar deja un hueco: revisa el resultado y usa Auto Align Clips si ese montaje es de clips consecutivos. S8 actualizó en diciembre el ajuste de zoom: cada ampliación duplicó la escala en su prueba. Si necesitas medirla, divide el ancho de un clip conocido por su duración y vuelve a medir tras cambiar el zoom. Guíate por la regla visible y por la reproducción. Una pausa intencionada de tensión no es material sobrante.
 
 Para una pista continua aprobada, ajusta la imagen a la voz. Si sobra vídeo al final: coloca el cabezal en el final real del audio, selecciona solo el vídeo que cruza ese punto, usa Cut y retira únicamente el fragmento visual sobrante de la línea de tiempo. Conserva el archivo fuente y el audio aprobado.
 
@@ -45,8 +45,12 @@ Primero revisa el cabezal: si está después del último clip, el negro puede se
 5. Busca el nombre exacto en My Videos cuando termine y abre el resultado.
 6. Descarga con el control visible si quieres conservarlo. Comprueba que abre, tiene el formato esperado y se oye.
 
+La interfaz observada por S8 el 18 de diciembre muestra New/Open dentro del menú ≡ en anchuras estrechas; después de New hay que elegir explícitamente el lienzo. El primer Save de ese proyecto abrió Save project con un campo de nombre. El diálogo de exportación ofrecía Create; si ya aparece una caja Progress de un export anterior, Close permite esperar sin detenerlo. My Videos abrió un diálogo con opciones Play y Download. Comprueba los controles de tu cuenta.
+
+Si quieres dos orientaciones o dos estéticas, usa la planificación de [20](20_FOTOS_HISTORIAS_TEMATICAS_Y_FORMATOS.md). Para montaje con una voz clonada en Videosly, consulta [21](21_CLONEVOICE_Y_VIDEOSLY.md).
+
 La orientación del proyecto, generador y medios debe coincidir. Las fuentes trabajan con 9:16 o 16:9; el rango que muestre tu cuenta es el que puedes usar. La exportación y la publicación en la galería son operaciones distintas; para conservar el vídeo no necesitas publicarlo.
 
-Revisa el aviso de conservación de archivos que muestre VideoExpress en ese momento; no supongas almacenamiento indefinido. Conserva también guion, referencias y prompts de las escenas aprobadas.
+El aviso observado por S8 en diciembre ofrecía hasta 50 días de conservación de archivos. Revisa el que muestre VideoExpress en ese momento; no supongas almacenamiento indefinido. Conserva también guion, referencias y prompts de las escenas aprobadas.
 
 Procedencia: S1 §8–9, S2 montaje, S3 §7–8, S5 §10–13, S6 §15–18 y S7 pasos 5–7. La revisión del cabezal y la carpeta correcta incorpora la experiencia del proyecto Enodi, identificada en 13.

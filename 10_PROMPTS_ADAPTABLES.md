@@ -110,6 +110,8 @@ Añade el texto exacto con un elemento editable; no atribuyas exactitud numéric
 
 Usa movimiento D para un plano continuo o el esquema multi-shot de 05 si hay etapas que necesitan ángulos distintos. El estilo acuarela es una opción estética; no una condición para todo contenido histórico.
 
+Las nuevas fichas contienen ejemplos originales adicionales de [dos personajes](18_DOS_PERSONAJES_Y_TRANSICIONES.md), [actores realistas con varios planos](19_PERSONAJES_REALISTAS_Y_VOCES.md), [retratos estilizados y escenas temáticas](20_FOTOS_HISTORIAS_TEMATICAS_Y_FORMATOS.md), [clips visuales para una locución externa](21_CLONEVOICE_Y_VIDEOSLY.md) e [ilustraciones de documental](22_DOCUMENTALES_CON_EVIDENCIA.md).
+
 ## Antes de entregar un prompt
 
 Comprueba que no quedan marcadores; que identidad, pose y objeto no se contradicen; que la imagen contiene lo que usará el movimiento; que el texto hablado está en el campo correcto; y que el estado final permite continuar la historia. La IA debe entregar las selecciones de interfaz fuera del bloque copiable.

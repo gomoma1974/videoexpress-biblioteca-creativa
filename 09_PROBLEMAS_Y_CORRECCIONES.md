@@ -24,6 +24,18 @@ Identifica primero si el problema está en la imagen, el movimiento, el audio o 
 | No se respeta el formato | Selector del proyecto frente al diálogo de generación | Ajustar ambos antes de generar; no confiar en un recorte posterior |
 | El prompt cambia solo | Opciones Automatically enhance | Desactivar cuando sea posible; revisar el texto y resultado si no se puede |
 
+## Diagnóstico añadido tras la revisión de diciembre
+
+| Síntoma | Ajuste a probar |
+| --- | --- |
+| Un primer plano sale de cuerpo entero | Usa la parte de la ficha visible desde el pecho, omite calzado y pantalones, y define los límites del encuadre ([20](20_FOTOS_HISTORIAS_TEMATICAS_Y_FORMATOS.md)). |
+| Dos rostros parecen fusionados | Revisa asignación de referencias, rasgos distintos, lado de pantalla y composición; si sigue fallando, usa planos individuales ([18](18_DOS_PERSONAJES_Y_TRANSICIONES.md)). |
+| El oyente mueve los labios | Atribuye la frase al hablante por rasgos visibles, describe el gesto silencioso del oyente y prueba un solo turno por clip ([19](19_PERSONAJES_REALISTAS_Y_VOCES.md)). |
+| El acento cambia | Repite la misma descripción vocal, comprueba los ajustes y escucha las tomas ([19](19_PERSONAJES_REALISTAS_Y_VOCES.md)). |
+| El diálogo aparece escrito dentro del vídeo | Revisa los clips hablados e indica que sus palabras solo se oyen, sin texto ni subtítulos dibujados ([16](16_MINI_DRAMAS.md)). |
+| Un formato corta el motivo principal | Comprueba formato del lienzo, imagen y generador, y replantea la composición para esa orientación ([20](20_FOTOS_HISTORIAS_TEMATICAS_Y_FORMATOS.md)). |
+| Una voz clonada o un proyecto de Videosly queda pendiente | Confirma el nombre/identidad del clon, el estado del proyecto y la conexión antes de duplicar o reemplazar nada ([21](21_CLONEVOICE_Y_VIDEOSLY.md)). |
+
 ## Cómo pedir ayuda con un resultado
 
 Describe lo esperado, lo observado, el modo elegido, el texto exacto y qué ya probaste. Si puedes compartir una imagen o clip, la IA revisará solo lo que realmente pueda observar. No hace falta repetir toda la historia para corregir una mano o una frase.

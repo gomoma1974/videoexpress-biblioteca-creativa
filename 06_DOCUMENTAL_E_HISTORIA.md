@@ -8,6 +8,8 @@
 
 **Explicación 2D por frase:** S6 coordina una frase y un clip, alternando personajes, mapas, documentos, objetos y comparaciones visuales. Su ruta de audio es la narración integrada de 03.
 
+S13 añade un método de clasificación de imágenes y palabras de entrada que permite preparar documentales con voz clonada, archivo verificable, tarjetas de texto y reconstrucción visual. Consulta [22](22_DOCUMENTALES_CON_EVIDENCIA.md).
+
 ## Investigar antes del prompt
 
 Prepara un registro de afirmaciones: qué se dice, fecha o época, fuente, confianza y cómo representarlo. Prioriza archivos, museos, universidades, organismos y publicaciones de investigación apropiadas. Distingue hecho, interpretación y reconstrucción visual. Si un detalle no se conoce, no lo conviertas en un hecho por necesitar una imagen.
